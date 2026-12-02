@@ -245,6 +245,12 @@
    "feed": "fca",
    "title": "Authorities complete 2026 review of payments Memorandum of Understanding",
    "published": true
+  },
+  "https://www.eba.europa.eu/node/20314": {
+   "date": "2026-12-02T09:32:30+00:00",
+   "feed": "eba",
+   "title": "EBA E-mail alert 1 December, 2026",
+   "published": false
   }
  }
 }
