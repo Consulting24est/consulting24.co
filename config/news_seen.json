@@ -251,6 +251,18 @@
    "feed": "eba",
    "title": "EBA E-mail alert 1 December, 2026",
    "published": false
+  },
+  "https://www.eba.europa.eu/node/20323": {
+   "date": "2026-12-04T09:32:44+00:00",
+   "feed": "eba",
+   "title": "EBA E-mail alert 3 December, 2026",
+   "published": false
+  },
+  "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law": {
+   "date": "2026-12-04T09:32:50+00:00",
+   "feed": "fca",
+   "title": "Litigation funding: access to justice does not justify breaking the law",
+   "published": false
   }
  }
 }
