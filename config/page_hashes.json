@@ -3964,8 +3964,8 @@
 "lastmod": "2026-09-21"
 },
 "https://www.consulting24.co/news/": {
-"hash": "1a1cd72fa33f6b153c68d34a6e6b9194",
-"lastmod": "2026-11-27"
+"hash": "83f259bec9064eda6ac790cddce2c445",
+"lastmod": "2026-12-15"
 },
 "https://www.consulting24.co/news/esma-flags-market-risks-masked-by-investor-optimism/": {
 "hash": "4c270ad998b623957337878e4782a169",
@@ -12002,5 +12002,9 @@
 "https://www.consulting24.co/news/regulators-complete-2026-review-of-payments-mou/": {
 "hash": "8d2f2b169c84551adeac592acb99b354",
 "lastmod": "2026-11-27"
+},
+"https://www.consulting24.co/news/esma-urges-investors-to-check-crypto-provider-authorisation/": {
+"hash": "e3d0a101d83e42b71919d79a1dabba0d",
+"lastmod": "2026-12-15"
 }
 }

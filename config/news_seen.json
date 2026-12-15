@@ -275,6 +275,12 @@
    "feed": "sec",
    "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
    "published": false
+  },
+  "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers": {
+   "date": "2026-12-15T10:28:42+00:00",
+   "feed": "esma",
+   "title": "ESMA calls on investors to check the status of their crypto providers",
+   "published": true
   }
  }
 }

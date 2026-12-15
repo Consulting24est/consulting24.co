@@ -6,7 +6,15 @@
     <atom:link href="https://www.consulting24.co/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Regulatory developments affecting crypto licensing, each sourced to a primary regulator publication.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:15:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:28:46 +0000</lastBuildDate>
+    <item>
+      <title>ESMA urges investors to check crypto provider authorisation</title>
+      <link>https://www.consulting24.co/news/esma-urges-investors-to-check-crypto-provider-authorisation/</link>
+      <guid isPermaLink="true">https://www.consulting24.co/news/esma-urges-investors-to-check-crypto-provider-authorisation/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:28:42 +0000</pubDate>
+      <description>The European Securities and Markets Authority is calling on consumers to verify whether their crypto-asset service provider is authorised in the European Union and to take action if it is not.</description>
+      <source url="https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers">European Securities and Markets Authority (ESMA)</source>
+    </item>
     <item>
       <title>Regulators complete 2026 review of payments MoU</title>
       <link>https://www.consulting24.co/news/regulators-complete-2026-review-of-payments-mou/</link>
