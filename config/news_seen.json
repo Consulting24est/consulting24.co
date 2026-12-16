@@ -281,6 +281,12 @@
    "feed": "esma",
    "title": "ESMA calls on investors to check the status of their crypto providers",
    "published": true
+  },
+  "https://www.mfsa.mt/news-item/esma-calls-on-investors-to-check-the-status-of-their-crypto-providers/": {
+   "date": "2026-12-16T19:23:55+00:00",
+   "feed": "mfsa",
+   "title": "ESMA Calls on Investors to Check the Status of Their Crypto Providers",
+   "published": false
   }
  }
 }
