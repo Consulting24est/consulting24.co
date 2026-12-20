@@ -1,6 +1,6 @@
 {
   "publication": "Consulting24",
-  "updated": "2026-12-15T10:28:42+00:00",
+  "updated": "2026-12-20T09:32:56+00:00",
   "items": [
     {
       "slug": "esma-tells-unauthorised-crypto-firms-to-wind-down-eu-operations-as-mica",
@@ -290,6 +290,24 @@
       ],
       "published": "2026-12-15T10:28:42+00:00",
       "modified": "2026-12-15T10:28:42+00:00",
+      "corrections": []
+    },
+    {
+      "slug": "esma-consults-on-revisions-to-csd-participant-default-guidelines",
+      "title": "ESMA consults on revisions to CSD participant default guidelines",
+      "summary": "ESMA has launched a consultation on proposed revisions to its guidelines on central securities depository participant default rules and procedures, covering default circumstances, notification, testing and DLT settlement infrastructures.",
+      "body_html": "<p>The European Securities and Markets Authority (ESMA) has launched a consultation on proposed revisions to its guidelines on central securities depository (CSD) participant default rules and procedures under the Central Securities Depositories Regulation (CSDR). ESMA, described in the document as the EU&#x27;s financial markets regulator and supervisor, published the consultation under its Post Trading work on 18/12/2026.</p>\n  <p>ESMA states that default management procedures are an important safeguard for the resilience of EU securities markets. According to the document, they help CSDs respond to a participant default in a predictable way, limiting potential disruptions to securities settlement.</p>\n  <h2>Proposed clarifications and improvements</h2>\n  <p>In the review, ESMA proposes to clarify the circumstances that may constitute a participant default. It also proposes to improve notification and communication arrangements and to strengthen the testing of default procedures. ESMA says the aim is to ensure that CSDs have clear, effective and proportionate arrangements to manage participant defaults.</p>\n  <p>The document also considers the application of the guidelines to Distributed Ledger Technology (DLT) settlement infrastructures.</p>\n  <h2>Simplification and burden reduction</h2>\n  <p>As part of ESMA&#x27;s efforts to simplify requirements and reduce unnecessary administrative burden, the consultation seeks stakeholders&#x27; views on potential aspects of the guidelines that could be streamlined without weakening the effectiveness of default management.</p>\n  <h2>Next steps</h2>\n  <p>ESMA invites all interested stakeholders to provide feedback through ESMA&#x27;s consultation page by 12 February 2027. Based on the feedback received, ESMA expects to finalise the revised Guidelines later in 2027.</p>\n  <p>The document lists Cristina Bonillo Olivares, Senior Communications Officer, as the contact for press. It also references the consultation paper on CSDR Guidelines on CSD participants default rules and procedures, dated 18/12/2026, with reference ESMA74-2119945926-3768.</p>\n  <p class=\"callout\"><strong>What this means:</strong> EU rules set the floor for anyone serving EU clients, so a change here usually changes the sequencing of an application rather than the destination. Consulting24 delivers CASP-track company and licensing work directly in Estonia and Lithuania, and the binding constraint is normally the regulator&#x27;s queue rather than the incorporation.</p>",
+      "source_name": "European Securities and Markets Authority (ESMA)",
+      "source_url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management",
+      "source_date": "2027-02-12",
+      "jurisdiction": "European Union",
+      "keywords": [
+        "crypto licence",
+        "regulation",
+        "ESMA"
+      ],
+      "published": "2026-12-20T09:32:56+00:00",
+      "modified": "2026-12-20T09:32:56+00:00",
       "corrections": []
     }
   ]

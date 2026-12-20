@@ -287,6 +287,18 @@
    "feed": "mfsa",
    "title": "ESMA Calls on Investors to Check the Status of Their Crypto Providers",
    "published": false
+  },
+  "https://www.eba.europa.eu/node/20379": {
+   "date": "2026-12-20T09:32:53+00:00",
+   "feed": "eba",
+   "title": "EBA E-mail alert 18 December, 2026",
+   "published": false
+  },
+  "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management": {
+   "date": "2026-12-20T09:32:56+00:00",
+   "feed": "esma",
+   "title": "ESMA consults on strengthening CSD default management",
+   "published": true
   }
  }
 }
