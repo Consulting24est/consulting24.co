@@ -299,6 +299,12 @@
    "feed": "esma",
    "title": "ESMA consults on strengthening CSD default management",
    "published": true
+  },
+  "https://www.mfsa.mt/publication/notice-of-voluntary-surrender-of-crypto-asset-service-provider-by-bp23-ca-limited/": {
+   "date": "2026-12-23T09:32:45+00:00",
+   "feed": "mfsa",
+   "title": "Notice of Voluntary Surrender of Crypto-Asset Service Provider by BP23 CA Limited",
+   "published": false
   }
  }
 }
