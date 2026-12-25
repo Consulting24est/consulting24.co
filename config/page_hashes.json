@@ -3964,8 +3964,8 @@
 "lastmod": "2026-09-21"
 },
 "https://www.consulting24.co/news/": {
-"hash": "342a375ad3ce2910a91461ec63d27044",
-"lastmod": "2026-12-20"
+"hash": "28ea9c6ce6c0600071cf25a21fb473f0",
+"lastmod": "2026-12-25"
 },
 "https://www.consulting24.co/news/esma-flags-market-risks-masked-by-investor-optimism/": {
 "hash": "4c270ad998b623957337878e4782a169",
@@ -12010,5 +12010,9 @@
 "https://www.consulting24.co/news/esma-consults-on-revisions-to-csd-participant-default-guidelines/": {
 "hash": "aca86c86164bfe18e0c331e47209c930",
 "lastmod": "2026-12-20"
+},
+"https://www.consulting24.co/news/esma-publishes-spotlight-on-markets-newsletter-for-november-and-december-2026/": {
+"hash": "0ddb38e7162d9c60f973a20a27f26c94",
+"lastmod": "2026-12-25"
 }
 }

@@ -305,6 +305,12 @@
    "feed": "mfsa",
    "title": "Notice of Voluntary Surrender of Crypto-Asset Service Provider by BP23 CA Limited",
    "published": false
+  },
+  "https://www.esma.europa.eu/press-news/esma-news/esmas-latest-spotlight-markets-newsletter-brings-2026-close": {
+   "date": "2026-12-25T09:33:07+00:00",
+   "feed": "esma",
+   "title": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close",
+   "published": true
   }
  }
 }
